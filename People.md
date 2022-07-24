@@ -21,3 +21,4 @@
 - Harvard Public Policy lecturer
 - Her book: The True Costs of Misinformation
 - Her [webinar](https://ccct.uchicago.edu/events/true-costs-misinformation/) at UChicago
+- A project led by her team: [Technology for Social Change Project](https://shorensteincenter.org/programs/technology-social-change/)
