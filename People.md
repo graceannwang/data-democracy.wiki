@@ -2,7 +2,7 @@
 
 **Anne Applebaum**
 
-**Chenhao Tan**
+[**Chenhao Tan**](https://chenhaot.com/)
 - NLP
 
 **Marshini Chetty**
