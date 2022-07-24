@@ -1,5 +1,7 @@
 ## Writers
 **Maria Ressa**
+- CEO, Rappler; 2021 Nobel Peace Prize Winner
+- Speaker at [UChicago Disinfo Conference](https://disinfo2022.com/)
 
 **Anne Applebaum**
 - The Atlantic writer
