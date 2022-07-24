@@ -8,6 +8,6 @@
 [HKS Misinformation Review](https://misinforeview.hks.harvard.edu/)
 
 # Labs
-
+[Duke Polarization Lab](https://www.polarizationlab.com/home)
 
 # Conferences
