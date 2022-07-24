@@ -11,3 +11,4 @@
 [Duke Polarization Lab](https://www.polarizationlab.com/home)
 
 # Conferences
+[8th International Conference on Computational Social Science](https://www.ic2s2.org/)
