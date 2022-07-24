@@ -1,1 +1,1 @@
-Welcome to the data-democracy wiki!
+Misinformation, political polarization, hate speech resources
